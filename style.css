@@ -97,7 +97,7 @@ img { display: block; max-width: 100%; }
   box-shadow: 0 2px 16px rgba(0, 0, 0, 0.30);
 }
 /* fill the bar's height so nav content centers vertically within it */
-#navbar .container { height: 100%; }
+#navbar .container { height: 100%; max-width: 1400px; }
 .nav-inner {
   height: 100%;
   display: flex;
@@ -815,10 +815,7 @@ footer {
   .venue-grid { grid-template-columns: 1fr; gap: 36px; }
 }
 
-@media (max-width: 768px) {
-  .section { padding: 56px 0; }
-  .section-header { margin-bottom: 40px; }
-
+@media (max-width: 1280px) {
   /* ── Navbar ── */
   .nav-links {
     display: none;
@@ -835,6 +832,11 @@ footer {
   .nav-links a { display: block; padding: 11px 14px; border-radius: var(--radius); }
   .nav-links .nav-cta { margin-left: 0; margin-top: 8px; text-align: center; }
   .nav-toggle { display: flex; }
+}
+
+@media (max-width: 768px) {
+  .section { padding: 56px 0; }
+  .section-header { margin-bottom: 40px; }
 
   /* ── Page header ── */
   .page-header { padding: calc(var(--nav-h) + 32px) 0 36px; }
